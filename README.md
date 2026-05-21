@@ -1,30 +1,44 @@
-# CoheDancers
+<h1 align="center">🔄 CoheDancers</h1>
+<h3 align="center">Enhancing Interactive Group Dance Generation through Music-Driven Coherence Decomposition</h3>
 
-Code for ACM Multimedia 2025 paper  
-**"CoheDancers: Enhancing Interactive Group Dance Generation through Music-Driven Coherence Decomposition"**
+<p align="center">
+  <a href="https://dl.acm.org/doi/epdf/10.1145/3746027.3755267">
+    <img src="https://img.shields.io/badge/Paper-ACM_DL-0085CA?logo=acm&logoColor=white" alt="Paper">
+  </a>
+  <a href="https://sun-happy-ykx.github.io/CoheDancers/">
+    <img src="https://img.shields.io/badge/Project-Page-2ea44f?logo=githubpages&logoColor=white" alt="Project Page">
+  </a>
+  <a href="#code">
+    <img src="https://img.shields.io/badge/Training-Code-4169e1?logo=github&logoColor=white" alt="Training Code">
+  </a>
+</p>
 
-[Paper](https://dl.acm.org/doi/10.1145/3746027.3755267)
+<p align="center">
+  <img src="./cohedancersteaser.png" width="90%" alt="CoheDancers teaser">
+</p>
+
+> **Abstract**: Dance generation is crucial and challenging, particularly in domains like dance performance and virtual gaming. In the current body of literature, most methodologies focus on Solo Music2Dance. While there are efforts directed towards Group Music2Dance, these often suffer from a lack of coherence, resulting in aesthetically poor dance performances. Thus, we introduce CoheDancers, a novel framework for Music-Driven Interactive Group Dance Generation. CoheDancers aims to enhance group dance generation coherence by decomposing it into three key aspects: synchronization, naturalness, and fluidity. Correspondingly, we develop a Cycle Consistency based Dance Synchronization strategy to foster music-dance correspondences, an Auto-Regressive-based Exposure Bias Correction strategy to enhance the fluidity of the generated dances, and an Adversarial Training Strategy to augment the naturalness of the group dance output. Collectively, these strategies enable CoheDancers to produce highly coherent group dances with superior quality. Furthermore, to establish better benchmarks for Group Music2Dance, we construct the most diverse and comprehensive open-source dataset to date, I-Dancers, featuring rich dancer interactions, and create comprehensive evaluation metrics. Experimental evaluations on I-Dancers and other extant datasets substantiate that CoheDancers achieves unprecedented state-of-the-art performance. Code will be released.
 
 ---
 
 
 
-## Announcement
+## 📢 Announcement
 
 🎉 **I-Dancers dataset is now available!**  
 Download link is provided below.
 
 
 
-# Dataset
+## 📚 Dataset
 
 We provide the **I-Dancers** dataset, which includes processed music features, semantic music embeddings, SMPL-based 3D motion sequences, and raw audio clips.
 
-### Download
+### 📥 Download
 
 -  Download the **I-Dancers** dataset from [Google Drive ](https://drive.google.com/file/d/14GJ-TKEw8q1aU7pcS3C0Ym6TSs2LvZOo/view?usp=sharing).
 
-###  Dataset Structure
+### 🧩 Dataset Structure
 
 ```
 I-Dancers/
@@ -36,9 +50,11 @@ I-Dancers/
 
 
 
-# Code
+<a id="code"></a>
 
-## Set up the Environment
+## 🚀 Code
+
+### 🛠️ Set up the Environment
 
 To set up the necessary environment for running this project, follow the steps below:
 
@@ -58,7 +74,7 @@ To set up the necessary environment for running this project, follow the steps b
 
 ---
 
-## Download Additional Resources
+## 📦 Download Additional Resources
 
 - Download our **preprocessed music and dance features** and place them into the `./Pretrained/` folder:  
   [Download Link (placeholder)](https://drive.google.com/placeholder)
@@ -67,7 +83,7 @@ To set up the necessary environment for running this project, follow the steps b
 
 ---
 
-## Directory Structure
+## 🧩 Directory Structure
 
 After downloading the necessary data and models, ensure the directory structure follows the pattern below:
 
@@ -86,16 +102,16 @@ CoheDancers/
 
 ---
 
-## Training
+## 🏋️ Training
 
 Training code and instructions will be released soon.  
 **Coming soon...**
 
 ---
 
-## Evaluation
+## 📏 Evaluation
 
-### 1. Generate Dance Sequences
+### 🎬 1. Generate Dance Sequences
 
 To generate a sample dance based on a demo music clip:
 
@@ -105,7 +121,7 @@ python demo_gpt.py
 
 This will generate the dance motion corresponding to the given music.
 
-### 2. Evaluate Dance Quality
+### 🧪 2. Evaluate Dance Quality
 
 To evaluate the model’s performance using the defined metrics:
 
@@ -116,7 +132,7 @@ python test_gpt.py
 
 ---
 
-# Citation
+## 📄 Citation
 
 ```bibtex
 @inproceedings{10.1145/3746027.3755267,
