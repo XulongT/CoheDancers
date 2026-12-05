@@ -76,10 +76,18 @@ To set up the necessary environment for running this project, follow the steps b
 
 ## 📦 Download Additional Resources
 
-- Download our **preprocessed music and dance features** and place them into the `./Pretrained/` folder:  
-  [Download Link (placeholder)](https://drive.google.com/placeholder)
-- Download the **pretrained model weights** and place them into the `./output/` folder:  
-  [Download Link (placeholder)](https://drive.google.com/placeholder)
+Both the demo and evaluation need the following files under the project root:
+
+| Resource | Path |
+| --- | --- |
+| Group GPT checkpoint | `output/group_gpt/500/Model/model.pth` |
+| Retrieval checkpoint | `output/MD-Retrieval/60/Model/model.pth` |
+| Normalization statistics | `Pretrained/mean.pt` and `Pretrained/std.pt` |
+| SMPL female model | `Pretrained/SMPL/SMPL_FEMALE.pkl` |
+
+The I-Dancers archive linked above provides the evaluation data for
+`test_gpt.py`, which reads from `I-Dancers/`. The demo reads from `demo/`.
+The checkpoints and normalization files are separate from the dataset download.
 
 ---
 
